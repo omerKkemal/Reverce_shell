@@ -454,30 +454,30 @@ help
 
 **Example Output:**
 ```
-                                   ╔═══════════════════════════════════════════════════════════════╗
-                                   ║                    NETCUT & REVERSE SHELL                     ║
-                                   ║                         HELP MENU                             ║
-                                   ╠═══════════════════════════════════════════════════════════════╣
-                                   ║                                                               ║
-                                   ║  l-host <command>     : Execute command on local host         ║
-                                   ║  Example: l-host ls                                           ║
-                                   ║                                                               ║
-                                   ║  download <file>      : Download file from target             ║
-                                   ║  Example: download video.mp4                                  ║
-                                   ║                                                               ║
-                                   ║  server <IP:PORT>     : Start HTTP server on target           ║
-                                   ║  Example: server 127.0.0.1:55555                              ║
-                                   ║  Note: Only recommended on same network                       ║
-                                   ║                                                               ║
-                                   ║  target-ip            : Show target IP address                ║
-                                   ║  Example: target-ip                                           ║
-                                   ║                                                               ║
-                                   ║  output_save <T/F>    : Enable/disable output saving          ║
-                                   ║  Example: output_save True                                    ║
-                                   ║                                                               ║
-                                   ║  help                 : Show this help message                ║
-                                   ║                                                               ║
-                                   ╚═══════════════════════════════════════════════════════════════╝
+               ╔═══════════════════════════════════════════════════════════════╗
+               ║                    NETCUT & REVERSE SHELL                     ║
+               ║                         HELP MENU                             ║
+               ╠═══════════════════════════════════════════════════════════════╣
+               ║                                                               ║
+               ║  l-host <command>     : Execute command on local host         ║
+               ║  Example: l-host ls                                           ║
+               ║                                                               ║
+               ║  download <file>      : Download file from target             ║
+               ║  Example: download video.mp4                                  ║
+               ║                                                               ║
+               ║  server <IP:PORT>     : Start HTTP server on target           ║
+               ║  Example: server 127.0.0.1:55555                              ║
+               ║  Note: Only recommended on same network                       ║
+               ║                                                               ║
+               ║  target-ip            : Show target IP address                ║
+               ║  Example: target-ip                                           ║
+               ║                                                               ║
+               ║  output_save <T/F>    : Enable/disable output saving          ║
+               ║  Example: output_save True                                    ║
+               ║                                                               ║
+               ║  help                 : Show this help message                ║
+               ║                                                               ║
+               ╚═══════════════════════════════════════════════════════════════╝
 ```
 
 ---
