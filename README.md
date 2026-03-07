@@ -1,8 +1,3 @@
-<!--- Animated Header --->
-<p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2000&pause=500&color=FF4D4D&center=true&vCenter=true&width=600&lines=NetCut+%26+Reverse+Shell;Remote+Access+Tool;Cross-Platform+Control;Python+Backdoor;Security+Research" alt="Typing SVG" />
-</p>
-
 <!-- MAIN TITLE -->
 <p align="center">
   <img src="https://img.shields.io/badge/NETCUT--REVERSE_SHELL-REMOTE%20ACCESS%20TOOL-FF4D4D?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e" alt="NetCut-ReverseShell">
@@ -52,13 +47,13 @@
 
 ---
 
-## ⚠️ CRITICAL NOTICE
+## CRITICAL NOTICE
 
 <p align="center">
   <table>
     <tr>
       <td align="center" style="background: #1a1a2e; border-left: 6px solid #ff4d4d; border-radius: 10px; padding: 15px;">
-        <strong>🔴 EDUCATIONAL USE ONLY 🔴</strong><br>
+        <strong> EDUCATIONAL USE ONLY </strong><br>
         This tool is strictly for <strong>educational purposes, authorized testing, and security research</strong>.<br>
         Unauthorized access to computer systems is illegal. Users must comply with all applicable laws.<br>
         <em>The author assumes NO liability for misuse or damages.</em>
@@ -69,7 +64,7 @@
 
 ---
 
-## 📋 NAVIGATION MENU
+## NAVIGATION MENU
 
 <p align="center">
   <a href="#-overview"><img src="https://img.shields.io/badge/Overview-FF4D4D?style=for-the-badge&logo=homeassistant&logoColor=white"></a>
@@ -83,7 +78,7 @@
 
 ---
 
-## 🔭 OVERVIEW
+## OVERVIEW
 
 **NetCut & Reverse Shell** is a Python-based remote access tool that allows controlling another computer or phone through a reverse shell connection. It consists of two main components:
 
@@ -106,28 +101,28 @@ graph LR
 
 ---
 
-## ✨ KEY FEATURES
+## KEY FEATURES
 
 <div align="center">
   
-| Icon | Module | Description |
-|:----:|:--------|:------------|
-| 🎯 | **Reverse Shell** | Establish remote shell access to target machine |
-| 📡 | **NetCat Listener** | Listen for incoming reverse connections |
-| 📁 | **File Download** | Download files from target to local machine |
-| 🌐 | **HTTP Server** | Run HTTP server on target for browser access |
-| 💻 | **Local Execution** | Execute commands on local machine remotely |
-| 🔍 | **Target IP** | Display target machine IP address |
-| 💾 | **Output Saving** | Save command outputs to file |
-| 📱 | **Cross-Platform** | Works on Windows, Linux, Android |
-| 🔄 | **File Conversion** | Convert to .exe or .apk for deployment |
-| 🖥️ | **Built-in Help** | Comprehensive command help system |
+| Module | Description |
+|:--------|:------------|
+| **Reverse Shell** | Establish remote shell access to target machine |
+| **NetCat Listener** | Listen for incoming reverse connections |
+| **File Download** | Download files from target to local machine |
+| **HTTP Server** | Run HTTP server on target for browser access |
+| **Local Execution** | Execute commands on local machine remotely |
+| **Target IP** | Display target machine IP address |
+| **Output Saving** | Save command outputs to file |
+| **Cross-Platform** | Works on Windows, Linux, Android |
+| **File Conversion** | Convert to .exe or .apk for deployment |
+| **Built-in Help** | Comprehensive command help system |
 
 </div>
 
 ---
 
-## 🏗️ ARCHITECTURE
+## ARCHITECTURE
 
 ```
                    ┌─────────────────────────────────────────────────────────────────┐
@@ -177,7 +172,7 @@ graph LR
 
 ---
 
-## 🔧 INSTALLATION
+## INSTALLATION
 
 ```bash
 # Clone the repository
@@ -198,7 +193,7 @@ pip3 install -r requirements.txt
 
 ---
 
-## 🚀 HOW TO USE
+## HOW TO USE
 
 ### Step 1: Start NetCat Listener (Attacker Machine)
 
@@ -236,7 +231,7 @@ You can now execute commands on the target machine.
 
 ---
 
-## 📖 COMMANDS REFERENCE
+## COMMANDS REFERENCE
 
 ### Command Overview
 
@@ -314,12 +309,12 @@ reverse_shell> download report.pdf
 ```
 
 **Supported File Types:**
-- 📹 Videos (.mp4, .avi, .mkv)
-- 🎵 Music (.mp3, .wav, .flac)
-- 📄 Documents (.pdf, .docx, .txt)
-- 📸 Images (.jpg, .png, .gif)
-- 📦 Archives (.zip, .rar, .tar)
-- 📱 Apps (.apk, .exe, .deb)
+- Videos (.mp4, .avi, .mkv)
+- Music (.mp3, .wav, .flac)
+- Documents (.pdf, .docx, .txt)
+- Images (.jpg, .png, .gif)
+- Archives (.zip, .rar, .tar)
+- Apps (.apk, .exe, .deb)
 
 **Notes:**
 - Files are saved to a `downloads` folder in the current directory
@@ -355,15 +350,15 @@ reverse_shell> server 0.0.0.0:8080
 http://127.0.0.1:55555
 ─────────────────────────────────
 Directory listing:
-📁 Documents/
-📁 Downloads/
-📄 config.json
-📄 data.txt
-📁 Pictures/
+Documents/
+Downloads/
+config.json
+data.txt
+Pictures/
 ```
 
 **Important Notes:**
-- ⚠️ Only recommended on the same network
+- Only recommended on the same network
 - Use `0.0.0.0` to bind to all interfaces
 - Access via browser using target's IP address
 - Server runs in background thread
@@ -482,7 +477,7 @@ help
 
 ---
 
-## 📱 CONVERTING TO EXE / APK
+## CONVERTING TO EXE / APK
 
 ### Convert to Windows Executable (.exe)
 
@@ -593,32 +588,32 @@ python setup.py apk --name "SystemUpdate" --package org.example.systemupdate --v
 
 ---
 
-## ⚠️ SECURITY & ETHICS NOTICE
+## SECURITY & ETHICS NOTICE
 
 This tool is capable of:
 
-### 🔴 Capabilities
+### Capabilities
 - Remote shell access to target systems
 - File transfer and download
 - HTTP server deployment
 - Local and remote command execution
 - Cross-platform operation (Windows, Linux, Android)
 
-### ⚖️ Authorized Use Cases
-- ✅ Penetration testing with written authorization
-- ✅ Security research in isolated labs
-- ✅ Educational demonstrations
-- ✅ Personal learning about reverse shells
-- ✅ Testing your own systems
+### Authorized Use Cases
+- Penetration testing with written authorization
+- Security research in isolated labs
+- Educational demonstrations
+- Personal learning about reverse shells
+- Testing your own systems
 
-### ❌ Prohibited Use Cases
-- ❌ Unauthorized access to any system
-- ❌ Criminal or malicious activities
-- ❌ Production systems without permission
-- ❌ Violation of computer fraud laws
-- ❌ Any use causing harm or damage
+### Unauthorized Use Cases
+- Unauthorized access to any system
+- Criminal or malicious activities
+- Production systems without permission
+- Violation of computer fraud laws
+- Any use causing harm or damage
 
-### 📜 Legal Compliance
+### Legal Compliance
 Users must comply with:
 - Local, state, and federal laws
 - Computer Fraud and Abuse Act (CFAA) in the US
@@ -633,7 +628,7 @@ Users must comply with:
 
 ---
 
-## 🤝 CONTRIBUTING
+## CONTRIBUTING
 
 Contributions that improve the tool or add educational value are welcome.
 
@@ -646,18 +641,18 @@ Contributions that improve the tool or add educational value are welcome.
 5. **Open** a Pull Request
 
 ### Contribution Ideas
-- 🐛 Bug fixes
-- 🔒 Enhanced security features
-- 📱 Additional platform support
-- 📚 Documentation improvements
-- 🎨 Better output formatting
-- 🚀 Performance optimizations
+- Bug fixes
+- Enhanced security features
+- Additional platform support
+- Documentation improvements
+- Better output formatting
+- Performance optimizations
 
 For major changes, please open an issue first to discuss your ideas.
 
 ---
 
-## 📜 LICENSE
+## LICENSE
 
 **Educational Use Only**
 
@@ -666,22 +661,22 @@ Copyright © 2024 Omer Kemal
 This software is provided **solely for educational purposes**. No license, express or implied, is granted for any unauthorized or commercial use.
 
 ### Permissions
-- ✅ Educational use in academic settings
-- ✅ Personal learning and development
-- ✅ Authorized security testing
-- ✅ Security research in lab environments
+- Educational use in academic settings
+- Personal learning and development
+- Authorized security testing
+- Security research in lab environments
 
 ### Restrictions
-- ❌ No commercial use without explicit permission
-- ❌ No redistribution for malicious purposes
-- ❌ No unauthorized deployment
-- ❌ No modification for illegal activities
+- No commercial use without explicit permission
+- No redistribution for malicious purposes
+- No unauthorized deployment
+- No modification for illegal activities
 
 **Disclaimer:** This software comes with ABSOLUTELY NO WARRANTY. The author is not responsible for any misuse or damages resulting from the use of this software.
 
 ---
 
-## ✍️ AUTHOR
+## AUTHOR
 
 <div align="center">
   
@@ -701,17 +696,9 @@ For questions, feedback, or responsible disclosure, please open an issue on GitH
 
 <!-- FOOTER -->
 <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3000&pause=500&color=FF4D4D&center=true&vCenter=true&width=400&lines=Educational+Use+Only;Authorized+Testing+Only;Security+Research;Learn+Responsibly" alt="Footer Typing SVG" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/NetCut--ReverseShell-Educational%20Use%20Only-FF4D4D?style=for-the-badge">
   <img src="https://img.shields.io/badge/Python-3.6%2B-3776AB?style=for-the-badge">
   <br>
   <sub>© 2023 NetCut & Reverse Shell. For Authorized Educational Use Only.</sub>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&gradient=FF4D4D,FF8C8C,FFC2C2"/>
 </p>
 ```
