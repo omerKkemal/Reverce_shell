@@ -656,7 +656,7 @@ For major changes, please open an issue first to discuss your ideas.
 
 **Educational Use Only**
 
-Copyright © 2024 Omer Kemal
+Copyright © 2023 Omer Kemal
 
 This software is provided **solely for educational purposes**. No license, express or implied, is granted for any unauthorized or commercial use.
 
