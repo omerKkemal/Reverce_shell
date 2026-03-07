@@ -708,7 +708,7 @@ For questions, feedback, or responsible disclosure, please open an issue on GitH
   <img src="https://img.shields.io/badge/NetCut--ReverseShell-Educational%20Use%20Only-FF4D4D?style=for-the-badge">
   <img src="https://img.shields.io/badge/Python-3.6%2B-3776AB?style=for-the-badge">
   <br>
-  <sub>© 2024 NetCut & Reverse Shell. For Authorized Educational Use Only.</sub>
+  <sub>© 2023 NetCut & Reverse Shell. For Authorized Educational Use Only.</sub>
 </p>
 
 <p align="center">
