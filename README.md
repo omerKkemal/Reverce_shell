@@ -275,7 +275,7 @@ I'm not responsible for your bad decisions.
 
 **Omer Kemal** – security researcher, developer, caffeine addict.
 
-- [GitHub](https://github.com/omer-devil/netcut-and-reverce_shell)
+- [GitHub](https://github.com/omerKkemal/netcut-and-reverce_shell)
 
 ---
 
